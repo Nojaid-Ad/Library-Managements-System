@@ -2,7 +2,7 @@
 
 <p align="center">
   <img 
-    src="https://readme-typing-svg.herokuapp.com?size=36&duration=3000&color=1A81E2&center=true&vCenter=true&width=800&lines=Developed+By;Nojaid+Abdu"
+    src="https://readme-typing-svg.herokuapp.com?size=36&duration=3000&color=1A81E2&center=true&vCenter=true&width=800&lines=Developed+By;Nojaid+Ad"
     alt="Developed By"
   />
 </p>
