@@ -38,7 +38,7 @@ The application uses **SQLite** as a lightweight local database and connects via
 - Add new users  
 - Update user information  
 - Delete users  
-- View all users in a tables 
+- View all users in a table
 
 ### Book Management
 - Add new books  
